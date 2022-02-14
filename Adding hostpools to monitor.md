@@ -1,13 +1,17 @@
-Currently, the only way to register hostpools is by adding an entry to the CosmosDB container manually. In the future, this may be automated by querying the resources that the _user-assigned managed identity_ has read-access to.
+## Automatically adding hostpools
 
-## Getting the resource ID of the hostpool
+As of [v2022.01.03](https://github.com/Smalls1652/SmallsOnline.AVD.ResourceManager/releases/tag/v2022.01.03) hostpools are automatically added every 30 minutes. Hostpools are automatically added based off what the _user-assigned managed identity_ has access to. For more info on configuring the permissions, [[view the "Assigning permissions" docs|Assigning permissions]].
+
+## Manually adding hostpools
+
+### Getting the resource ID of the hostpool
 
 1. In the Azure portal, navigate to the hostpool resource.
 2. When the pane for the hostpool is loaded, click the **Properties** link on the left-hand side of the pane.
 3. Copy the text in the textbox labled **Resource ID**.
     - You can click the copy button on the far-right side of the textbox to quickly copy it.
 
-## Adding an entry to the database
+### Adding an entry to the database
 
 1. In the Azure portal, navigate to the _Azure CosmosDB_ resource that was created for this deployment.
 2. When the pane for the hostpool is loaded, click the **Data Explorer** link on the left-hand side of the pane.
