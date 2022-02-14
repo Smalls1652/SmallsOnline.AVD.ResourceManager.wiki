@@ -1,5 +1,3 @@
-# Assigning permissions
-
 In order for the resource manager to work, the _user-assigned managed identity_ needs to have the necessary permissions to interact with the resources in Azure.
 
 ## Creating a custom role in Azure

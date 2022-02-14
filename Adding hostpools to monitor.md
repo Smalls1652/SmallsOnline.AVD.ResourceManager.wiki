@@ -1,5 +1,3 @@
-# Adding hostpools to monitor
-
 Currently, the only way to register hostpools is by adding an entry to the CosmosDB container manually. In the future, this may be automated by querying the resources that the _user-assigned managed identity_ has read-access to.
 
 ## Getting the resource ID of the hostpool

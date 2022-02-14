@@ -1,5 +1,3 @@
-# How to deploy to Azure
-
 ## Overview
 
 In order to utilize Azure Virtual Desktop Resource Manager, you'll need to have all of the resources created. These are the following resources needed to deploy:
