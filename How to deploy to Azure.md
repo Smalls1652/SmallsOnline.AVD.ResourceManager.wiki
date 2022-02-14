@@ -9,7 +9,7 @@ In order to utilize Azure Virtual Desktop Resource Manager, you'll need to have 
 - Azure Storage Account
 - User-assigned managed identity
 
-![A visualized sample of the resources.](../.github/repo-imgs/sample-resource-visualizer.png)
+![A visualized sample of the resources.](_images/sample-resource-visualizer.png)
 
 ## Deployment methods
 
@@ -26,7 +26,7 @@ You will need to do the following:
 
 Here's an example:
 
-![Example of template parameters in the Azure portal.](../.github/repo-imgs/deploy-to-azure_template/deployment-parameters.png)
+![Example of template parameters in the Azure portal.](_images/deploy-to-azure_template/deployment-parameters.png)
 
 #### With a pre-built ZIP package
 
