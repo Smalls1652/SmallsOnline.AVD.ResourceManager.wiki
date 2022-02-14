@@ -68,3 +68,7 @@ For guidance on deploying the compiled code to the Functions app, you'll want to
     - You'll need to **fork** this repo to do this.
     - For a guide on how to fork a repository on GitHub, [check out their documentation here](https://docs.github.com/en/get-started/quickstart/fork-a-repo).
     - For a guide on how to keep the fork up-to-date with this repo, [check out their documentation here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork).
+
+## Next steps
+
+- [[Assigning permissions|Assigning permissions]]
