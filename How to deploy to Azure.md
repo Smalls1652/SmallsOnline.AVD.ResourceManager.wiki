@@ -15,7 +15,7 @@ In order to utilize Azure Virtual Desktop Resource Manager, you'll need to have 
 
 ### Using the pre-made template
 
-The simplest solution will be to utilize [the Azure ARM template that's included in this repository here](../azure/deploy-avd-rscmgr.json) ([Bicep version](../azure/deploy-avd-rscmgr.bicep)). You can click the button below to deploy the template directly from the Azure Portal.
+The simplest solution will be to utilize [the Azure ARM template that's included in this repository here](https://github.com/Smalls1652/SmallsOnline.AVD.ResourceManager/blob/main/azure/templates/deploy-avd-rscmgr.json) ([Bicep version](https://github.com/Smalls1652/SmallsOnline.AVD.ResourceManager/blob/main/azure/templates/deploy-avd-rscmgr.bicep)). You can click the button below to deploy the template directly from the Azure Portal.
 
 You will need to do the following:
 
