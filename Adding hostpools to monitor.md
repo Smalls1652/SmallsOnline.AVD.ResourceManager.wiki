@@ -6,7 +6,7 @@ As of [v2022.01.03](https://github.com/Smalls1652/SmallsOnline.AVD.ResourceManag
 
 > **⚠️ Note:**
 > 
-> As of `v2022.02.02`, you **must** apply a tag to the hostpool resource you want to be automatically added. Prior versions do not require this step.
+> As of `v2022.02.02`, you **must** apply a tag to the hostpool resource you want to be automatically added and must have followed the previous steps for assigning the permissions. Prior versions do not require this step.
 
 To enable ResourceManager to automatically monitor a hostpool, you need to add a resource tag on the hostpool object in Azure. This what you need to add:
 
