@@ -2,6 +2,24 @@
 
 As of [v2022.01.03](https://github.com/Smalls1652/SmallsOnline.AVD.ResourceManager/releases/tag/v2022.01.03) hostpools are automatically added every 30 minutes. Hostpools are automatically added based off what the _user-assigned managed identity_ has access to. For more info on configuring the permissions, [[view the "Assigning permissions" docs|Assigning permissions]].
 
+### Assign tag to hostpool
+
+> **⚠️ Note:**
+> 
+> As of `v2022.02.02`, you **must** apply a tag to the hostpool resource you want to be automatically added. Prior versions do not require this step.
+
+To enable ResourceManager to automatically monitor a hostpool, you need to add a resource tag on the hostpool object in Azure. This what you need to add:
+
+| **Name** | **Value** |
+| --- | --- |
+| **AVDResourceManagerEnabled** | `true` |
+
+If you want to remove it from being monitored, you can either remove the tag entirely or you can modify the tag to this:
+
+| **Name** | **Value** |
+| --- | --- |
+| **AVDResourceManagerEnabled** | `false` |
+
 ## Manually adding hostpools
 
 ### Getting the resource ID of the hostpool
